@@ -430,7 +430,7 @@ function buildSummary(data) {
 
       (summary[shop]["SPECIAL PAYMENT"] || 0) -
 
-      (summary[shop]["ADJUSTMENT"] || 0) -
+      (summary[shop]["ADJUSTMENT"] || 0) +
 
       (summary[shop]["DP COMM"] || 0) -
 
